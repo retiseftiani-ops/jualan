@@ -1,0 +1,86 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #fef6f9;
+  color: #333;
+}
+
+header {
+  background-color: #6eb3f3;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.produk-section {
+  padding: 30px;
+  text-align: center;
+}
+
+.produk-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.produk {
+  background-color: white;
+  border-radius: 10px;
+  width: 200px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.produk:hover {
+  transform: scale(1.05);
+}
+
+.produk img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #63dbff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4fddf0;
+}
+
+.keranjang-section {
+  background-color: #fff0f5;
+  padding: 30px;
+  text-align: center;
+}
+
+#daftarKeranjang {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+#daftarKeranjang li {
+  margin: 5px 0;
+}
+
+.checkout-btn {
+  background-color: #4caf50;
+  padding: 10px 20px;
+  font-size: 16px;
+}

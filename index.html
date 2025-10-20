@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOKO SKINCARE DYNA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧴 TOKO SKINCARE DYNA</h1>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#keranjang">Keranjang</a>
+    </nav>
+  </header>
+
+  <section id="produk" class="produk-section">
+    <h2>✨ PRODUK SKINCARE SKINTIFIC</h2>
+    <div class="produk-container">
+      <div class="produk">
+        <img src="cushion.jpg.jpg" alt="Serum Wajah">
+        <h3>CUSHION</h3>
+        <p>Rp150.000</p>
+        <button onclick="tambahKeranjang('CUSHION', 150.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="D.JPG.jpg" alt="Toner">
+        <h3>POWDER</h3>
+        <p>Rp130.000</p>
+        <button onclick="tambahKeranjang('POWDER', 130.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="con.jpg.jpg" alt="Moisturizer">
+        <h3>CONCEALER</h3>
+        <p>Rp120.000</p>
+        <button onclick="tambahKeranjang('CONCEALER', 120.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="s.jpg.jpg" alt="Sunscreen">
+        <h3>SETTING SPRAY</h3>
+        <p>Rp117.000</p>
+        <button onclick="tambahKeranjang('SETTING SPRAY', 117.000)">Tambah ke Keranjang</button>
+      </div>
+        <div class="produk">
+        <img src="mask.jpg.jpg" alt="Serum Wajah">
+        <h3>MASK</h3>
+        <p>Rp95.000</p>
+        <button onclick="tambahKeranjang('MASK', 95.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="mois.jpg.jpg" alt="Toner">
+        <h3>MOISTURIZER</h3>
+        <p>Rp133.000</p>
+        <button onclick="tambahKeranjang('Moisturizer', 133.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="s.jpg.jpg" alt="Moisturizer">
+        <h3>SUNCREEN</h3>
+        <p>Rp100.000</p>
+        <button onclick="tambahKeranjang('Sunscreen', 100.000)">Tambah ke Keranjang</button>
+      </div>
+      <div class="produk">
+        <img src="l.jpg.jpg" alt="Sunscreen">
+        <h3>LIPSERUM</h3>
+        <p>Rp103.000</p>
+        <button onclick="tambahKeranjang('LIPSERUM', 103.000)">Tambah ke Keranjang</button>
+      <section id="produk" class="produk-section">
+      </div>
+    </div>
+  </section>
+
+  <section id="keranjang" class="keranjang-section">
+    <h2>🛍️ Keranjang Belanja</h2>
+    <ul id="daftarKeranjang"></ul>
+    <h3 id="totalHarga">Total: Rp0</h3>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Toko Skincare Dyna| Kulit Sehat, Hidup Cerah 🌸</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
